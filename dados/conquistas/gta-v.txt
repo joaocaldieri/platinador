@@ -1,0 +1,77 @@
+Bem-vindo a Los Santos;Você retomou um carro e correu com ele pelo centro de uma metrópole ensolarada.;false;ACH00
+Uma Amizade Ressuscitada;Com amigos como esses, quem precisa de inimigos?;false;ACH01
+O Salário Nosso de Cada Dia;É hora de dar uma escapadinha.;false;ACH02
+A Hora da Verdade;Você descobriu a verdade sobre Brad.;false;ACH03
+Viver ou Morrer em Los Santos;Você completou a missão final.;false;ACH04
+Duro como Diamante;Você fez a limpa na Vangelico para pagar o Martin Madrazo.;false;ACH05
+Subversivo;Você roubou uma super arma experimental da Merryweather... e devolveu para eles.;false;ACH06
+Levou um sacode;Você realizou uma Jogada Ensaiada clássica.;false;ACH42
+Pequena Cidade, Grande Golpe;Você impressionou no Festival da Galinha de Paleto Bay.;false;ACH07
+Os Escravos do Governo;Você recuperou informações confidenciais de um prédio federal altamente protegido.;false;ACH08
+O Grande Golpe!;Isso não é mais um sonho.;false;ACH09
+Ouro Maciço!;Ganhe 70 Medalhas de Ouro jogando Missões da História e Estranhos e Doidos.;false;ACH10
+Vida Bandida;Atinja 100% de Conclusão de Jogo.;false;ACH11
+Turista em San Andreas;Explore toda a Los Santos e Blaine County;false;ACH50
+Na Vida, Somos Todos Passageiros;Compre a Downtown Cab Co. e complete uma corrida de cliente particular.;false;ACH12
+TP Industries Logística Bélica;Compre o Hangar da Pista de Pouso McKenzie e vença a corrida armamentista.;false;ACH13
+Multidisciplinado;Conquiste a medalha de ouro em todos os hobbies e passatempos possíveis.;false;ACH14
+Muito Além das Estrelas;Colete e devolva todas as peças da nave espacial.;false;ACH15
+Um Mistério Solucionado;Solucione o mistério de Leonora Johnson.;false;ACH16
+Gestão de Resíduos;Compre a antiga doca e colete todo o lixo nuclear.;false;ACH17
+Sangue no Zóio;Complete todas as Matanças.;false;ACH18
+Exibicionista;Complete todos os Saltos Únicos.;false;ACH19
+Kifflom!;Você completou o Programa Epsilon e alcançou a paz interior.;false;ACH20
+Exército de Três Homens;Sobreviva um Nível de Procurado de pelo menos 3 estrelas 3 min com os 3 personagens fora de missão.;false;ACH21
+O Mar Não Está Para Peixes;Você vai precisar de um barco maior...;false;ACH22
+Acólito Altruísta;Forneça uma inocente vítima para o Culto Altruísta.;false;ACH23
+Uma Dinherama;Gaste um total de $200 milhões entre todos os três personagens.;false;ACH24
+Aplicando em Alfa Puro;Lucre no mercado de ações cobrindo todos os investimentos.;false;ACH25
+Tunando o Meu Ferro;Modifique completamente uma arma.;false;ACH26
+Procurado: Vivo ou Bem Vivo;Entregue o alvo de uma caça de recompensa vivo.;false;ACH27
+Los Santos Customs;Modifique completamente um veículo.;false;ACH28
+Por Um Triz;Complete todos os desafios Ponte Aérea e Voo de Faca.;false;ACH29
+Carne Fresca;GTA Online: Complete o Tutorial.;false;ACH30
+Criminoso Meia-boca;GTA Online: Alcance o Nível 25.;false;ACH31
+Na Correria;GTA Online: Alcance o Nível 50.;false;ACH32
+Acima da Lei;GTA Online: Alcance o Nível 100.;false;ACH33
+Número Uno;GTA Online: Obtenha o primeiro lugar em todos os jogos competitivos.;false;ACH34
+The Midnight Club;GTA Online: Utilize um Veículo Personalizado para ganhar 5 corridas.;false;ACH35
+Seleção Não Natural;GTA Online: Complete todas as 10 ondas de ataque de uma partida de Sobrevivência.;false;ACH36
+Passageiro/Motorista;GTA Online: Oriente o seu motorista e fique em 1º lugar como Co-piloto no Modo Rally.;false;ACH38
+Corra como o Vento;GTA Online: Sobreviva por um dia com uma Recompensa pela sua cabeça.;false;ACH39
+De Lavada;GTA Online: Termine um Ataque de Gangue sem morrer e mate pelo menos 10 inimigos.;false;ACH40
+Condecorado;GTA Online: Ganhe 30 Prêmios de Platina.;false;ACH41
+157;GTA Online: Assalte todas as 20 Lojas com êxito.;false;ACH43
+Aproveite a Sua Estadia;GTA Online: Participe de tudo o que Los Santos tem a oferecer.;false;ACH45
+Parte do Comando;GTA Online: Complete um Serviço como membro de um Comando.;false;ACH46
+Reembolso Total;GTA Online: Mate o ladrão que lhe roubou.;false;ACH47
+Batendo um Fio;GTA Online: Peça um Helicóptero de Reforço pela primeira vez.;false;ACH48
+O Sonho Americano;GTA Online: Seja dono de uma Casa, uma Garagem e um Veículo Segurado.;false;ACH49
+Uma Nova Perspectiva;Você jogou GTA V no modo 1ª pessoa por 15 horas.;false;ACH51
+Esteja Preparado;GTA Online: Complete um Planejamento de Golpe.;false;ACHH1
+Em nome da ciência;GTA Online: Complete Invasão ao L. Humane e Financiamento - Série A (líder ou membro da Equipe).;false;ACHH2
+Saque Fácil;GTA Online: Complete o Golpe da Fleeca e o do Pacific Standard (líder ou membro da Equipe).;false;ACHH3
+Liberdade Condicional;GTA Online: Complete o Golpe da Fuga da Prisão (líder ou membro da Equipe).;false;ACHH4
+Manda-chuva;GTA Online: Invista o seu dinheiro suado para montar um Golpe.;false;ACHH5
+De Quatro;GTA Online: Como líder do Golpe, determine a divisão final dos ganhos em 25% a todos os jogadores.;false;ACHH6
+Viva um Pouco;GTA Online: Gaste um total de $8.000.000 em veículos incluídos na atualização Os Golpes.;false;ACHH7
+Intocável;GTA Online: Complete um Final de Golpe sem sofrer dano.;false;ACHH8
+Cérebro da Operação;GTA Online: Ganhe 25 medalhas de platina em Planejamentos e Finais de Golpes.;false;ACHH10
+Visionário de Vinewood;Crie e exporte um vídeo usando o Editor Rockstar ou entre no Modo Diretor 5 vezes.;false;ACHH11
+Majestoso;Crie e exporte 10 vídeos usando o Editor Rockstar ou entre no Modo Diretor 10 vezes.;false;ACHR2
+Humanos de Los Santos;Desbloqueie todos os personagens especiais e entre no Modo Diretor como um ator da categoria.;false;ACHR3
+Diretor de Primeira Viagem; Entre no Modo Diretor pela primeira vez com um ator desbloqueado.;false;ACHR4
+Amor Animal;Entre no Modo Diretor como um ator animal desbloqueado pela primeira vez.;false;ACHR5
+Um Grande Elenco;Desbloqueie todos os personagens do Modo História e entre no Modo Diretor como um ator da categoria.;false;ACHR6
+Filme Cult;Entre no Modo Diretor com o Cris Formage.;false;ACHR7
+Por todos os cantos;Visite todas as locações do Modo Diretor.;false;ACHR8
+Ator do Coração;Entre no Modo Diretor com qualquer um dos seus personagens do GTA Online.;false;ACHR9
+ Criptozoologista;Desbloqueie todos os animais.;false;ACHR10
+Primeiros Passos;GTA Online: Você preparou o Golpe do Juízo Final.;false;ACHGO1
+Os Vazamentos de Dados;GTA Online: Você completou o Ato I do Golpe do Juízo Final como líder ou parte da equipe.;false;ACHGO2
+O Problema Bogdan;GTA Online: Você completou o Ato II do Golpe do Juízo Final como líder ou parte da equipe.;false;ACHGO3
+O Cenário do Juízo Final;GTA Online: Você completou o Ato III do Golpe do Juízo Final como líder ou parte da equipe.;false;ACHGO4
+O Mundo Merece Ser Salvo;GTA Online: Você completou o Golpe do Juízo Final como líder ou parte da equipe.;false;ACHGO5
+Obliteração Espacial;GTA Online: Você matou outro jogador usando o Canhão Espacial.;false;ACHGO6
+Elitista;GTA Online: Você completou os 3 Desafios de Elite da atualização O Golpe do Juízo Final.;false;ACHGO7
+Cérebros da Operação;GTA Online: Você completou os 3 Desafios Mestre do Crime da atualização O Golpe do Juízo Final.;false;ACHGO8

@@ -1,0 +1,137 @@
+Timber!!;Chop down your first tree.;false;TIMBER
+No Hobo;Build a house suitable enough for your first town NPC, such as the guide, to move into.;false;NO_HOBO
+Stop! Hammer Time!;Obtain your first hammer via crafting or otherwise.;true;OBTAIN_HAMMER
+Ooo! Shiny!;Mine your first nugget of ore with a pickaxe.;false;OOO_SHINY
+Heart Breaker;Discover and smash your first heart crystal underground.;false;HEART_BREAKER
+Heavy Metal;Obtain an anvil made from iron or lead.;false;HEAVY_METAL
+I Am Loot!;Discover a golden chest underground and take a peek at its contents.;false;I_AM_LOOT
+Star Power;Craft a mana crystal out of fallen stars, and consume it.;false;STAR_POWER
+Hold on Tight!;Equip your first grappling hook.;false;HOLD_ON_TIGHT
+Eye on You;Defeat the Eye of Cthulhu, an ocular menace who only appears at night.;false;EYE_ON_YOU
+Smashing, Poppet!;Using explosives or your trusty hammer, smash a Shadow Orb or Crimson Heart in the evil parts of your world.;false;SMASHING_POPPET
+Worm Fodder;Defeat the Eater of Worlds, a massive worm whom dwells in the corruption.;false;WORM_FODDER
+Mastermind;Defeat the Brain of Cthulhu, an enourmous demon brain which haunts the creeping crimson.;false;MASTERMIND
+Where's My Honey?;Discover a large bee's hive deep in the jungle.;false;WHERES_MY_HONEY
+Sting Operation;Defeat the Queen Bee, the matriarch of the jungle hives.;false;STING_OPERATION
+Boned;Defeat Skeletron, the cursed guardian of the dungeon.;false;BONED
+Dungeon Heist;Steal a key from the dungeon's undead denizens, and unlock one of their precious golden chests.;false;DUNGEON_HEIST
+It's Getting Hot in Here;Spelunk deep enough to reach the molten underworld.;false;ITS_GETTING_HOT_IN_HERE
+Miner for Fire;Craft a molten pickaxe using the hottest of materials.;false;MINER_FOR_FIRE
+Still Hungry;Defeat the Wall of Flesh, the master and core of the world who arises after a great, burning sacrifice.;false;STILL_HUNGRY
+It's Hard!;Unleash the ancient spirits of light and darkness across your world, enabling much stronger foes and showering the world with dazzling treasures (and rainbows!).;false;ITS_HARD
+Begone, Evil!;Smash a demon or crimson altar with a powerful, holy hammer.;false;BEGONE_EVIL
+Extra Shiny!;Mine a powerful ore that has been newly blessed upon your world.;false;EXTRA_SHINY
+Head in the Clouds;Equip a pair of wings.;false;HEAD_IN_THE_CLOUDS
+Like a Boss;Obtain a boss-summoning item.;false;LIKE_A_BOSS
+Buckets of Bolts;Defeat the three nocturnal mechanical menaces: the Twins, the Destroyer, and Skeletron Prime.;false;BUCKETS_OF_BOLTS
+Drax Attax;Craft a drax or pickaxe axe using hallowed bars, and the souls of the three mechanical bosses.;false;DRAX_ATTAX
+Photosynthesis;Mine chlorophyte, an organic ore found deep among the thickest of flora.;false;PHOTOSYNTHESIS
+Get a Life;Consume a life fruit, which grows in the thick of subterranean jungle grass.;false;GET_A_LIFE
+The Great Southern Plantkill;Defeat Plantera, the overgrown monstrosity of the jungle's depths.;false;THE_GREAT_SOUTHERN_PLANTKILL
+Temple Raider;Breach the impenetrable walls of the jungle temple.;false;TEMPLE_RAIDER
+Lihzahrdian Idol;Defeat Golem, the stone-faced ritualistic idol of the lihzahrd tribe.;false;LIHZAHRDIAN_IDOL
+Robbing the Grave;Obtain a rare treasure from a difficult monster in the dungeon.;false;ROBBING_THE_GRAVE
+Big Booty;Unlock one of the dungeon's large, mysterious chests with a special key.;false;BIG_BOOTY
+Fish Out of Water;Defeat Duke Fishron, mutant terror of the sea.;false;FISH_OUT_OF_WATER
+Obsessive Devotion;Defeat the Ancient Cultist, fanatical leader of the dungeon coven.;false;OBSESSIVE_DEVOTION
+Star Destroyer;Defeat the four celestial towers of the moon.;false;STAR_DESTROYER
+Champion of Terraria;Defeat the Moon Lord.;false;CHAMPION_OF_TERRARIA
+Bloodbath;Survive a blood moon, a nocturnal event where the rivers run red and monsters swarm aplenty.;false;BLOODBATH
+Slippery Shinobi;Defeat King Slime, the lord of all things slimy.;false;SLIPPERY_SHINOBI
+Goblin Punter;Triumph over a goblin invasion, a ragtag regiment of crude, barbaric, pointy-eared warriors and their shadowflame sorcerers.;false;GOBLIN_PUNTER
+Walk the Plank;Triumph over a pirate invasion, a group of pillagers from the sea out for your booty... and your life!;false;WALK_THE_PLANK
+Kill the Sun;Survive a solar eclipse, a day darker than night filled with creatures of horror.;false;KILL_THE_SUN
+Do You Want to Slay a Snowman?;Triumph over the frost legion, a festive family of maniacal snowman mobsters.;false;DO_YOU_WANT_TO_SLAY_A_SNOWMAN
+Tin-Foil Hatter;Triumph over a martian invasion, when beings from out of this world come to scramble your brains and probe you in uncomfortable places.;false;TIN_FOIL_HATTER
+Baleful Harvest;Reach the 15th wave of a pumpkin moon, where evil lurks among the autumn harvest.;false;BALEFUL_HARVEST
+Ice Scream;Reach the 15th wave of a frost moon, where the festive season quickly degrades into madness.;false;ICE_SCREAM
+Sticky Situation;Survive the slime rain, where gelatinous organisms fall from the sky in droves.;false;STICKY_SITUATION
+Real Estate Agent;Have all possible town NPCs living in your world.;true;REAL_ESTATE_AGENT
+Not the Bees!;Fire a Bee Gun while wearing a full set of Bee Armor.;false;NOT_THE_BEES
+Jeepers Creepers;Stumble into a spider cavern in the underground.;false;JEEPERS_CREEPERS
+Funkytown;Build or encounter a glowing mushroom field above the surface.;false;FUNKYTOWN
+Into Orbit;You can only go down from here!;false;INTO_ORBIT
+Rock Bottom;The only way is up!;false;ROCK_BOTTOM
+Mecha Mayhem;Do battle against the Twins, the Destroyer, and Skeletron Prime simultaneously and emerge victorious.;false;MECHA_MAYHEM
+Gelatin World Tour;Defeat every type of slime there is!;false;GELATIN_WORLD_TOUR
+Fashion Statement;Equip armor or vanity clothing in all three social slots.;false;FASHION_STATEMENT
+Vehicular Manslaughter;Defeat an enemy by running it over with a minecart.;false;VEHICULAR_MANSLAUGHTER
+Bulldozer;Destroy a total of 10,000 tiles.;false;BULLDOZER
+There are Some Who Call Him...;Kill Tim.;false;THERE_ARE_SOME_WHO_CALL_HIM
+Deceiver of Fools;Kill a nymph.;false;DECEIVER_OF_FOOLS
+Sword of the Hero;Obtain a Terra Blade, forged from the finest blades of light and darkness.;false;SWORD_OF_THE_HERO
+Lucky Break;Survive a long fall with just a sliver of health remaining.;false;LUCKY_BREAK
+Throwing Lines;Throw a yoyo.;false;THROWING_LINES
+Dye Hard;Equip a dye in every possible dye slot.;false;DYE_HARD
+Sick Throw;Obtain the Terrarian.;false;SICK_THROW
+The Frequent Flyer;Spend over 1 gold being treated by the nurse.;false;FREQUENT_FLYER
+The Cavalry;Equip a mount.;false;THE_CAVALRY
+Completely Awesome;Obtain a minishark.;false;COMPLETELY_AWESOME
+Til Death...;Kill the groom.;false;TIL_DEATH
+Archaeologist;Kill Doctor Bones.;false;ARCHAEOLOGIST
+Pretty in Pink;Kill pinky.;false;PRETTY_IN_PINK
+Rainbows and Unicorns;Fire a rainbow gun while riding on a unicorn.;false;RAINBOWS_AND_UNICORNS
+You and What Army?;Command nine summoned minions simultaneously.;false;YOU_AND_WHAT_ARMY
+Prismancer;Obtain a rainbow rod.;false;PRISMANCER
+It Can Talk?!;Build a house in a mushroom biome and have the Truffle move in.;false;IT_CAN_TALK
+Watch Your Step!;Become a victim to a nasty underground trap.;false;WATCH_YOUR_STEP
+Marathon Medalist;Travel a total of 26.2 miles on foot.;false;MARATHON_MEDALIST
+Glorious Golden Pole;Obtain a golden fishing rod.;false;GLORIOUS_GOLDEN_POLE
+Servant-in-Training;Complete your 1st quest for the angler.;false;SERVANT_IN_TRAINING
+Good Little Slave;Complete your 10th quest for the angler.;false;GOOD_LITTLE_SLAVE
+Trout Monkey;Complete your 25th quest for the angler.;false;TROUT_MONKEY
+Fast and Fishious;Complete your 50th quest for the angler.;false;FAST_AND_FISHIOUS
+Supreme Helper Minion!;Complete a grand total of 200 quests for the angler.;false;SUPREME_HELPER_MINION
+Topped Off;Attain maximum health and mana possible without accessories or buffs.;false;TOPPED_OFF
+Slayer of Worlds;Defeat every boss in Terraria.;false;SLAYER_OF_WORLDS
+You Can Do It!;Survive your character's first full night.;false;YOU_CAN_DO_IT
+Matching Attire;Equip armor in all three armor slots: head, chest, and feet.;true;MATCHING_ATTIRE
+Benched;Craft your first work bench.;false;BENCHED
+Fae Flayer;Defeat the Empress of Light, responsible for all those flashy lights and glitter.;true;DEFEAT_EMPRESS_OF_LIGHT
+Just Desserts;Defeat Queen Slime, giving the coup-de-grace to the sovereign of all that jiggles.;false;DEFEAT_QUEEN_SLIME
+Don't Dread on Me;Defeat the Dreadnautilus, murderous mollusk lurking beneath the surface of the sanguine seas.;false;DEFEAT_DREADNAUTILUS
+Hero of Etheria;Repel the strongest forces the Old One's Army can muster.;false;DEFEAT_OLD_ONES_ARMY_TIER3
+Infinity +1 Sword;Obtain the Zenith, the culmination of a journey forged into the ultimate sword.;false;GET_ZENITH
+Boots of the Hero;Obtain the Terraspark Boots, forged from the finest boots of fire and ice.;false;GET_TERRASPARK_BOOTS
+A Rather Blustery Day;Fly a kite on a windy day.;false;FLY_A_KITE_ON_A_WINDY_DAY
+Quiet Neighborhood;Enter a misty graveyard filled with the surly dead.;false;FOUND_GRAVEYARD
+Hot Reels!;Drop a lure in a pool of lava for a pre-fried haul!;false;GO_LAVA_FISHING
+Heliophobia;Trick a gnome into turning into stone!;false;TURN_GNOME_TO_STATUE
+Leading Landlord;Meet with a tenant who's as happy as they possibly can be!;false;TALK_TO_NPC_AT_MAX_HAPPINESS
+Feeling Petty;Deliver headpats to the town pet.;false;PET_THE_PET
+Hey! Listen!;Encounter a fairy.;false;FIND_A_FAIRY
+Jolly Jamboree;What you're celebrating doesn't matter, just throw a party already!;false;THROW_A_PARTY
+Dead Men Tell No Tales;You were so preoccupied with whether or not you could open the chest that you didn't stop to think if you should.;false;DIE_TO_DEAD_MANS_CHEST
+An Eye For An Eye;Defeat Deerclops, the chilly one-eyed monstrosity from a foreign land.;false;DEFEAT_DEERCLOPS
+Feast of Midas;Obtain Golden Delight, the highest quality meal made from the highest quality . . . ingredients.;false;GET_GOLDEN_DELIGHT
+Unusual Survival Strategies;Delay death from drowning by drinking water. It doesn't make much sense, but you did what you had to do.;false;DRINK_BOTTLED_WATER_WHILE_DROWNING
+Black Mirror;Obtain the Cell Phone. You'll never leave home without it again.;false;GET_CELL_PHONE
+Ankhumulation Complete;Obtain the Ankh Shield, the finest protection from unpleasant maladies and ailments.;false;GET_ANKH_SHIELD
+Torch God;Invoked the wrath of the God of Torches, and survived long enough to earn its blessing.;false;GAIN_TORCH_GODS_FAVOR
+A Rare Realm;Some very special seeds can lead to unique and rewarding experiences. Can you find one?;false;PLAY_ON_A_SPECIAL_SEED
+The Great Slime Mitosis;Find all of the Slime Pets and have them move in!;false;ALL_TOWN_SLIMES
+A Shimmer In The Dark;Shimmer an item into another item. What other transmutations can you find?;false;TRANSMUTE_ITEM
+And Good Riddance!;Completely purify all Corruption, Crimson, and Hallow from your world, until the Dryad is satisfied!;false;PURIFY_ENTIRE_WORLD
+To Infinity... and Beyond!;Fly a Kwad Racer into outer space.;false;TO_INFINITY_AND_BEYOND
+Book Worm;Catalogue every creature in the world.;false;BOOK_WORM
+Boulder Lord;Prove your worth against the Moon Lord's worst.;false;BOULDER_LORD
+Queen Machine;Defeated the combined form of the 3 mechanical giants.;false;QUEEN_MACHINE
+Rollin’ In Your Grave;Take a ride in your final resting place.;false;ROLLIN_IN_YOUR_GRAVE
+Fear The Sun;Dawn the garb of a vampire and get a sunburn.;false;FEAR_THE_SUN
+It’s Shaling Outside;Survive the dreaded rain of boulders.;false;ITS_SHALING_OUTSIDE
+Extra Life;Die as a hardcore character and survive to tell the tale.;false;EXTRA_LIFE
+Grave Mistake;“Accidentally” kill a friend with your tombstone.;false;GRAVE_MISTAKE
+Spicy Licks;Jam out on a six stringed instrument.;false;SPICY_LICKS
+Organized Chaos;Find the ultra rare Rod of Discord.;false;ORGANIZED_CHAOS
+On Fleek;Spot the sun on a “cool” day.;false;ON_FLEEK
+Fortune Favors the Bould;Discover a friendly boulder.;false;FORTUNE_FAVORS_THE_BOULD
+Training Day;Get your villagers fully combat ready.;false;TRAINING_DAY
+Mini-Me;Become a Moon Lord impersonator.;false;MINI_ME
+Terrarist;Scare your villagers with a stink bug sword.;false;TERRARIST
+New Digs;Give any villager a new look.;false;NEW_DIGS
+My People Need Me;Embark on a one way trip into outer space.;false;MY_PEOPLE_NEED_ME
+Going Oldschool;Bring back the original title screen.;false;GOING_OLDSCHOOL
+Sea You Later;Craft the final upgrade to the Cell Phone.;false;SEA_YOU_LATER
+Trash Compactor;Research 50% of all items in Journey Mode.;false;TRASH_COMPACTOR
+Conservationist;Support sustainable logging by planting 100 acorns.;false;CONSERVATIONIST
+Interdimensional Recycling;Give the Dryad a can of Joja Cola.;false;INTERDIMENSIONAL_RECYCLING

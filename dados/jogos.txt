@@ -1,0 +1,3 @@
+GTA V;false;271590
+Terraria;false;105600
+Subnautica;false;264710

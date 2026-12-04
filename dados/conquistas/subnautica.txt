@@ -1,0 +1,17 @@
+Molhando Os Pés;Mergulhe pela primeira vez;false;DiveForTheVeryFirstTime
+Evento de Extinção Evitado;Conserte o reator da Aurora;false;RepairAuroraReactor
+Tecnologias Antigas;Encontre a Plataforma de Execução;false;FindPrecursorGun
+Atividade Térmica;Encontre a Usina Térmica;false;FindPrecursorLavaCastleFacility
+Siga pelo Rio Perdido;Encontre a Instalação de Pesquisa Sobre Doença;false;FindPrecursorLostRiverFacility
+Quatorze Mil Léguas Sob o Mar;Encontre a Instalação de Contenção Primária;false;FindPrecursorPrisonFacility
+Saudável;Cure a infecção;false;CureInfection
+Deixe Apenas Cápsulas do Tempo;Crie e utilize uma cápsula do tempo;false;DeployTimeCapsule
+Vivendo a Beira-Mar com Vista Para o Oceano;Encontre o habitat da Degasi na ilha flutuante;false;FindDegasiFloatingIslandsBase
+Siga a Degasi;Encontre o habitat da Degasi nas cavernas de coguléia;false;FindDegasiJellyshroomCavesBase
+Monstros Marinhos;Encontre o habitat da Degasi nas profundezas dos grandes recifes;false;FindDegasiDeepGrandReefBase
+Estabelecendo-se Para Uma Longa Estadia;Construa um habitat;false;BuildBase
+Propulsão Pessoal;Construa um Seamoth.;false;BuildSeamoth
+40-pés Abaixo Para Um;Construa um Cyclops;false;BuildCyclops
+Encomendado o P.R.A.W.N;Construa um Traje P.R.A.W.N.;false;BuildExosuit
+Vá Além das Estrelas;Lance o foguete Neptune;false;LaunchRocket
+"Melhor Amigo do Homem";Ache e choque um ovo de peixe-fofo;false;HatchCutefish
