@@ -6,7 +6,14 @@ Você pesquisa o jogo pelo nome, o programa traz a lista de conquistas da Steam 
 
 ## Por que esse projeto existe
 
-Eu queria um lugar só para ver o que falta em cada jogo, sem ficar abrindo a Steam. Também foi um jeito de praticar Java com um projeto meu: classes e objetos, telas com Swing, leitura e escrita de arquivos e busca de dados na internet.
+Quando eu tento platinar um jogo, acabo usando várias coisas ao mesmo tempo: a Steam para ver as conquistas, um site de guia para saber como fazer cada uma e a cabeça para lembrar o que já fiz. O Platinador junta tudo isso num lugar só:
+
+- a lista dos meus jogos, com a porcentagem de cada um e quais já platinei
+- as conquistas de cada jogo, puxadas direto da Steam, para marcar as que fiz
+- o guia de cada conquista a um clique
+- o jogo marcado como "Zerado", separado das conquistas
+
+Também foi um jeito de praticar Java com um projeto meu: classes e objetos, telas com Swing, leitura e escrita de arquivos e busca de dados na internet.
 
 ## Tecnologias
 
